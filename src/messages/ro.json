@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Sunny Beach Amusement Park (Luna Park), Sunny Beach — Ghidul vizitatorului: Bilete, Atracții & Program",
-    "description": "Ghidul vizitatorului pentru Sunny Beach Amusement Park (Лунапарк Слънчев бряг / Luna Park) din Sunny Beach, Bulgaria: locație, program de vizitare, bilete și prețuri pentru atracții, transport, vreme în timp real, sfaturi pe anotimpuri și itinerarii de familie."
+    "title": "Luna Park Sunny Beach – program și transport",
+    "description": "Planifică o vizită la Luna Park Sunny Beach, pe Flower Street. Află cum confirmi programul sezonier și cum ajungi de la autogară, din Burgas sau de la aeroport."
   },
   "header": {
     "sources": "Surse",
@@ -19,8 +19,8 @@
     "backToHome": "Înapoi la pagina principală"
   },
   "hero": {
-    "title": "Parcul de distracții din Sunny Beach",
-    "subtitle": "Luna Park · Parc de distracții · Sunny Beach, Bulgaria",
+    "title": "Luna Park Sunny Beach",
+    "subtitle": "Sunny Beach Amusement Park · Flower Street, Sunny Beach",
     "rating": "4.4",
     "reviewCount": "7.362 de recenzii",
     "type": "Parc de distracții",
@@ -29,15 +29,15 @@
   },
   "intro": {
     "title": "Descoperă Sunny Beach Amusement Park",
-    "description": "Bine ați venit la Sunny Beach Amusement Park (Лунапарк Слънчев бряг), recunoscut pe scară largă ca parcul de distracții central din Sunny Beach. Situat în inima stațiunii Sunny Beach, regiunea Burgas, Bulgaria, acest parc de distracții popular oferă diverse atracții și jocuri pentru vizitatori de toate vârstele.",
+    "description": "Luna Park Sunny Beach se află pe Flower Street, aproape de faleză. Pe hărți și în ghidurile în engleză apare și ca Sunny Beach Amusement Park. Dacă întrebi de drum, poți arăta numele bulgăresc din registrul turistic al municipalității Nessebar, Лунапарк Слънчев бряг.",
     "breadcrumb": "Sunny Beach Amusement Park → Sunny Beach → Regiunea Burgas → Bulgaria",
     "surroundingTitle": "Obiective și atracții în jurul Sunny Beach Amusement Park",
     "surroundingText": "Când vizitați Sunny Beach Amusement Park, turiștii pot explora cu ușurință monumente istorice și puncte de interes din împrejurimi, inclusiv Centrul Vechi Nessebar (sit UNESCO) și faleza din Sunny Beach.",
     "visitGuide": {
       "title": "Sfaturi pentru vizită",
       "items": [
-        "Cel mai bun moment pentru vizită este seara, când parcul este iluminat.",
-        "Cumpărați biletele online pentru a evita cozile.",
+        "Confirmă ora de deschidere pentru ziua aleasă înainte să planifici o vizită seara.",
+        "Dacă te întorci cu autobuzul seara, verifică din timp ultima cursă.",
         "Verificați prognoza meteo înainte de vizită.",
         "Aveți la dumneavoastră bani cash pentru mâncare și jocuri."
       ]
@@ -221,8 +221,12 @@
     "title": "Întrebări frecvente",
     "items": [
       {
-        "question": "Care este programul de vizitare al Sunny Beach Amusement Park?",
-        "answer": "Parcul este de obicei deschis între 18:00 și 00:00 în sezonul de vârf. Programul poate varia în funcție de anotimp și de condițiile meteo."
+        "question": "Când se deschide Luna Park Sunny Beach?",
+        "answer": "Confirmă dacă parcul funcționează în perioada vizitei și care este programul zilei la +359 897 847 003, numărul publicat de municipalitatea Nessebar. Pe vreme rea, întreabă și ce atracții funcționează."
+      },
+      {
+        "question": "Luna Park Sunny Beach și Sunny Beach Amusement Park sunt același loc?",
+        "answer": "Da. Ambele denumiri se referă la parcul de distracții de pe Flower Street. În bulgară se numește Лунапарк Слънчев бряг."
       },
       {
         "question": "Există o taxă de intrare?",
@@ -241,8 +245,8 @@
         "answer": "Parc se află într-o zonă pietonală centrală. Există mai multe parcări cu plată în apropiere, de exemplu lângă Gara Auto Centrală Sunny Beach."
       },
       {
-        "question": "Cât de departe este parcul de Nessebar?",
-        "answer": "Nessebar se află la doar circa 4 km de Sunny Beach. Puteți lua un autobuz local (liniile 1, 2, 5 sau 8) sau un taxi pentru a ajunge la parcul de distracții în circa 10–15 minute."
+        "question": "Cum ajung cu autobuzul din Nessebar?",
+        "answer": "Cursele către Sunny Beach deservesc stații diferite din orașul vechi și cel nou. Verifică stația de plecare și ultima cursă de întoarcere dacă mergi seara."
       },
       {
         "question": "Există toalete publice lângă parc?",
@@ -254,7 +258,7 @@
       },
       {
         "question": "Cum ajung la Sunny Beach Amusement Park?",
-        "answer": "Parc se află pe Strada Florilor (ул. „Цветна“), principala promenadă pietonală din Sunny Beach. Din centrul orașului Burgas sunt circa 35 km (autobuz sau mașină pe E87). De la Aeroportul Burgas (BOJ) sunt circa 26 km — luați un taxi, un transfer precomandat sau autobuzul de vară nr. 10. Gara Auto Centrală Sunny Beach se află la doar circa 800 m, o plimbare de 10 minute."
+        "answer": "Parcul este pe Flower Street, aproape de faleză, la distanță de mers pe jos de autogara Sunny Beach. Din Burgas, pleacă de la Autogara Sud. De la aeroport, verifică linia 15 către Burgas și schimbă acolo pentru Sunny Beach."
       },
       {
         "question": "Ce atracții și montagne russe există?",
@@ -269,7 +273,7 @@
   "basicInfo": {
     "title": "Informații de bază",
     "officialName": "Denumire oficială",
-    "officialNameValue": "Sunny Beach Amusement Park (Лунапарк Слънчев бряг)",
+    "officialNameValue": "Лунапарк Слънчев бряг (Luna Park Sunny Beach)",
     "type": "Tip atracție",
     "typeValue": "Parc de distracții",
     "country": "Țară",
@@ -288,15 +292,16 @@
     "plusCodeValue": "MPV7+59"
   },
   "hours": {
-    "title": "Program de vizitare",
+    "title": "Program și sezon de funcționare",
     "park": "Programul parcului",
-    "parkTime": "De obicei 18:00–00:00 (sezon de vârf)",
-    "bestTime": "Cel mai bun moment pentru vizită",
-    "bestTimeSpring": "Primăvara: Vreme blândă, mai puține aglomerații",
-    "bestTimeSummer": "Vara: Sezon de vârf, recomandate vizitele de seară",
-    "bestTimeAutumn": "Toamna: Temperaturi plăcute",
-    "bestTimeWinter": "Iarna: Funcționare limitată",
-    "tip": "Vizitele de seară oferă cea mai bună experiență, cu lumini și temperaturi mai răcoroase."
+    "parkTime": "Confirmă cu parcul programul pentru ziua vizitei.",
+    "bestTime": "Cum planifici vizita în funcție de sezon",
+    "bestTimeSpring": "Primăvara: Întreabă dacă sezonul a început.",
+    "bestTimeSummer": "Vara: Confirmă programul zilei și ce atracții funcționează.",
+    "bestTimeAutumn": "Toamna: Verifică dacă sezonul continuă.",
+    "bestTimeWinter": "Iarna: Confirmă că parcul este deschis înainte să faci un drum special.",
+    "tip": "Sună la +359 897 847 003 înainte de plecare, mai ales pe vreme rea. Întreabă atât de program, cât și de atracțiile care te interesează.",
+    "sourceLabel": "Datele de contact ale parcului pe Visit Nessebar"
   },
   "tickets": {
     "title": "Informații despre acces",
@@ -310,19 +315,21 @@
   "transport": {
     "title": "Cum ajungeți aici",
     "fromCenter": "Din centrul orașului Burgas",
-    "fromCenterDesc": "Sunny Beach se află la circa 35 km nord de Burgas. Cu mașina, urmați Ruta 9 / E87 spre nord timp de circa 35–40 de minute. Cu autobuzul, Autogara Sud Burgas (Автогара Юг) are curse frecvente spre Sunny Beach; de la stația Sunny Beach este o scurtă plimbare până la parc.",
+    "fromCenterDesc": "Din Burgas, ia un autobuz către Sunny Beach de la Autogara Sud (Автогара Юг), sectorul 3. Verifică stațiile din Nessebar pentru cursa aleasă și ultima plecare pentru întoarcerea de seară.",
     "fromStation": "De la gara auto",
-    "fromStationDesc": "Gara Auto Centrală Sunny Beach se află la doar circa 800 m de parc. După coborâre, mergeți spre plajă pe Strada Florilor (ул. „Цветна“) timp de circa 10 minute; zona pietonală duce direct la atracții.",
+    "fromStationDesc": "De la autogara Sunny Beach (Автогара Слънчев бряг), mergi pe jos spre mare și caută parcul pe Flower Street.",
     "fromAirport": "De la Aeroportul Burgas (BOJ)",
-    "fromAirportDesc": "Aeroportul Burgas se află la circa 26 km. Cea mai ușoară opțiune este un taxi sau un transfer precomandat (aprox. 30 de minute). Vara, autobuzul public nr. 10 leagă de asemenea aeroportul de Sunny Beach; verificați orarul curent la terminal.",
+    "fromAirportDesc": "Aeroportul Burgas indică autobuzul 15 către Burgas. Verifică ce curse opresc la terminal și schimbă la Autogara Sud pentru Sunny Beach. Poți lua și un taxi sau un transfer rezervat.",
     "taxi": "Taxi și rideshare",
     "taxiDesc": "Taxiurile sunt larg disponibile la Aeroportul Burgas, gara din Burgas și în tot Sunny Beach. Folosiți o cursă autorizată (clar marcată, cu aparat de taxat) și stabiliți prețul sau verificați aparatul înainte de îmbarcare. O cursă de la aeroport la centrul stațiunii durează de obicei 25–35 de minute, în funcție de sezon și trafic.",
     "publicTransport": "Transport public local",
-    "publicTransportDesc": "În Sunny Beach sau venind din apropierea Nessebar, luați autobuzele locale 1, 2, 5 sau 8 și coborâți la stațiile „Centru” (Център) sau „Strada Florilor” (Цветна). Cursele sunt mai frecvente din mai până în septembrie.",
+    "publicTransportDesc": "Din Nessebar, consultă orarul către Sunny Beach și verifică dacă autobuzul oprește în orașul vechi sau în orașul nou, după punctul tău de plecare.",
     "walking": "Pe jos",
-    "walkingDesc": "Parc se află în inima Sunny Beach, pe Strada Florilor, principala promenadă pietonală a stațiunii. Dacă stați în Sunny Beach, este o plimbare ușoară și plată de la aproape orice hotel.",
+    "walkingDesc": "Dacă stai în centrul stațiunii, mergi spre faleză și caută Лунапарк Слънчев бряг pe Flower Street.",
     "driving": "Cu mașina și parcarea",
-    "drivingDesc": "Setați navigația către „Sunny Beach Amusement Park”. Deoarece parcul este într-o zonă pietonală, sugerăm parcarea într-una din parcările cu plată din apropiere (de exemplu lângă Gara Auto Centrală) și parcurgerea ultimelor minute pe jos până la intrare."
+    "drivingDesc": "Setați navigația către „Sunny Beach Amusement Park”. Deoarece parcul este într-o zonă pietonală, sugerăm parcarea într-una din parcările cu plată din apropiere (de exemplu lângă Gara Auto Centrală) și parcurgerea ultimelor minute pe jos până la intrare.",
+    "busSourceLabel": "Orarul de la Autogara Sud din Burgas",
+    "airportSourceLabel": "Transport public de la Aeroportul Burgas"
   },
   "gallery": {
     "previous": "Fotografia anterioară",
@@ -490,15 +497,15 @@
         "name": "Primăvara (apr–iun)",
         "weather": "Zile blânde de 16–24°C cu ceruri vântoase, schimbătoare și ploi ocazionale.",
         "sea": "Marea se încălzește încet și este încă răcoroasă pentru înot la început; țărmul este liniștit.",
-        "park": "Parcul se deschide pentru sezon; serile sunt proaspete și promenada este calmă.",
+        "park": "Verifică dacă sezonul a început.",
         "tip": "O jachetă ușoară pentru seară și pantofi confortabili de mers."
       },
       {
         "key": "summer",
         "name": "Vara (iul–aug)",
-        "weather": "Călduroasă și uscată, 28–33°C ziua; programul de vizitare al parcului cade în seara mai răcoroasă.",
+        "weather": "Cald și uscat, cu temperaturi de 28–33°C ziua.",
         "sea": "Marea Neagră caldă, bună de înot (23–26°C) și plaje animată, pline de viață.",
-        "park": "Sezon de vârf — majoritatea atracțiilor funcționează, cu cel mai lung program și cele mai mari aglomerații după apus.",
+        "park": "Confirmă programul zilei înainte să planifici o vizită seara.",
         "tip": "Cremă solară, pălărie, apă și o baterie externă; sosiți devreme pentru a evita cozile."
       },
       {
@@ -506,7 +513,7 @@
         "name": "Toamna (sep–oct)",
         "weather": "Început de toamnă cald și stabil (22–27°C) răcindu-se spre octombrie, cu mai puține aglomerații.",
         "sea": "Marea rămâne plăcut de caldă până în septembrie — ideală pentru zile la plajă.",
-        "park": "Încă funcționează la începutul toamnei, cu temperaturi confortabile și cozi mai scurte.",
+        "park": "Întreabă dacă sezonul continuă.",
         "tip": "Straturi ușoare și o umbrelă mică pentru ploile ocazionale."
       },
       {
@@ -514,7 +521,7 @@
         "name": "Iarna (nov–mar)",
         "weather": "Răcoroasă și umedă, 5–11°C; stațiunea este în mare parte închisă și liniștită.",
         "sea": "Mare rece, cenușie, cu valuri mai furtunoase posibile de-a lungul coastei.",
-        "park": "În general închis în afara sezonului estival; confirmați înainte de a călători.",
+        "park": "Confirmă direct cu parcul înainte să planifici o vizită iarna.",
         "tip": "Planificați o vizită doar dacă ați confirmat programul sezonier de deschidere."
       }
     ],
@@ -523,7 +530,7 @@
   },
   "itineraries": {
     "title": "Itinerarii sugerate",
-    "overview": "Planuri flexibile construite în jurul diferitelor stiluri de călătorie. Temporizările presupun programul de seară al parcului în sezonul de vârf.",
+    "overview": "Alege unul dintre trasee după ce ai confirmat ora de deschidere pentru ziua vizitei.",
     "audienceTitle": "După tipul de vizitator",
     "audiences": [
       {

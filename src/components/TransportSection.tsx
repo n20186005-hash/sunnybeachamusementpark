@@ -9,6 +9,7 @@ export default function TransportSection() {
   const transportOptions = [
     {
       key: 'fromCenter',
+      source: { href: 'https://burgasbus.info/eng/?page_id=358', label: t('busSourceLabel') },
       icon: (
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
           <path d="M12 2L2 22h20L12 2z"/>
@@ -18,6 +19,7 @@ export default function TransportSection() {
     },
     {
       key: 'fromAirport',
+      source: { href: 'https://burgas-airport.bg/en/getting-around/public-transport', label: t('airportSourceLabel') },
       icon: (
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
           <path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21.5 4c0 0-2 .5-3.5 2L14.5 9.5l-8.2-1.8c-.8-.2-1.6.3-1.8 1.1-.2.8.3 1.6 1.1 1.8l6.3 1.4-3.4 3.4-2.8-.7c-.6-.2-1.2.1-1.4.7-.2.6.1 1.2.7 1.4l3.5.9 1.4 3.5c.2.6.8.9 1.4.7.6-.2.9-.8.7-1.4l-.7-2.8 3.4-3.4 1.4 6.3c.2.8 1 1.3 1.8 1.1.8-.2 1.3-1 1.1-1.8z"/>
@@ -100,6 +102,7 @@ export default function TransportSection() {
               icon={option.icon}
               title={t(option.key as any)}
               description={t(`${option.key}Desc` as any)}
+              source={option.source}
             />
           ))}
         </div>
@@ -108,7 +111,12 @@ export default function TransportSection() {
   );
 }
 
-function TransportCard({ icon, title, description }: { icon: ReactNode; title: string; description: string }) {
+function TransportCard({ icon, title, description, source }: {
+  icon: ReactNode;
+  title: string;
+  description: string;
+  source?: { href: string; label: string };
+}) {
   return (
     <div
       className="rounded-xl p-5 flex gap-4"
@@ -123,6 +131,11 @@ function TransportCard({ icon, title, description }: { icon: ReactNode; title: s
       <div>
         <h3 className="font-semibold mb-1" style={{ color: 'var(--text-primary)' }}>{title}</h3>
         <p className="text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{description}</p>
+        {source && (
+          <a className="mt-2 inline-block text-sm underline underline-offset-2" href={source.href}>
+            {source.label}
+          </a>
+        )}
       </div>
     </div>
   );

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Sunny Beach Amusement Park (Luna Park), Sunny Beach — Visitor Guide: Tickets, Rides & Hours",
-    "description": "Visitor guide to Sunny Beach Amusement Park (Лунапарк Слънчев бряг / Luna Park) in Sunny Beach, Bulgaria: location, opening hours, ride tickets & prices, transport, real-time weather, seasonal tips and family itineraries."
+    "title": "Sunny Beach Luna Park – Opening Hours & How to Get There",
+    "description": "Plan a visit to Sunny Beach Luna Park on Flower Street. See how to confirm seasonal opening hours and get there from Sunny Beach bus station, Burgas or the airport."
   },
   "header": {
     "sources": "Sources",
@@ -19,8 +19,8 @@
     "backToHome": "Back to Home"
   },
   "hero": {
-    "title": "Sunny Beach Amusement Park (Sunny Beach)",
-    "subtitle": "Luna Park · Amusement Park · Sunny Beach, Bulgaria",
+    "title": "Sunny Beach Luna Park",
+    "subtitle": "Sunny Beach Amusement Park · Flower Street, Sunny Beach, Bulgaria",
     "rating": "4.4",
     "reviewCount": "7,362 reviews",
     "type": "Amusement Park",
@@ -29,15 +29,15 @@
   },
   "intro": {
     "title": "Discover Sunny Beach Amusement Park",
-    "description": "Welcome to Sunny Beach Amusement Park (Лунапарк Слънчев бряг), widely recognized as the central amusement park of Sunny Beach. Located in the heart of Sunny Beach, Burgas Province, Bulgaria, this popular amusement park offers various rides and attractions for visitors of all ages.",
+    "description": "Sunny Beach Luna Park, also called Sunny Beach Amusement Park, is the fairground on Flower Street near the seafront. The Nessebar municipality lists it as Лунапарк Слънчев бряг. Use that name when asking for directions locally.",
     "breadcrumb": "Sunny Beach Amusement Park → Sunny Beach → Burgas Province → Bulgaria",
     "surroundingTitle": "Landmarks & Attractions Around Sunny Beach Amusement Park",
     "surroundingText": "When visiting Sunny Beach Amusement Park, visitors can easily explore surrounding historical landmarks and points of interest, including Nessebar Old Town (UNESCO World Heritage Site) and the Sunny Beach promenade.",
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
-        "Best time to visit is during the evening when the park is lit up.",
-        "Purchase tickets online to avoid queues.",
+        "Confirm the park’s opening time for your date before planning an evening visit.",
+        "If you’re coming by bus at night, check the last departure back before setting out.",
         "Check the weather forecast before your visit.",
         "Bring cash for food and games."
       ]
@@ -221,8 +221,12 @@
     "title": "Frequently Asked Questions",
     "items": [
       {
-        "question": "What are the opening hours of Sunny Beach Amusement Park?",
-        "answer": "The park is typically open from 18:00 to 00:00 during peak season. Hours may vary depending on the season and weather conditions."
+        "question": "When does Sunny Beach Luna Park open?",
+        "answer": "Confirm seasonal opening and the hours for your date at +359 897 847 003, the number listed by Nessebar municipality. In poor weather, ask which rides are running as well."
+      },
+      {
+        "question": "Are Sunny Beach Luna Park and Sunny Beach Amusement Park the same place?",
+        "answer": "Yes. Both names refer to the fairground on Flower Street. In Bulgarian, look for Лунапарк Слънчев бряг."
       },
       {
         "question": "Is there an entrance fee?",
@@ -241,8 +245,8 @@
         "answer": "The park is located in a central pedestrian zone. There are several paid parking lots nearby, for example near the Central Bus Station of Sunny Beach."
       },
       {
-        "question": "How far is the park from Nessebar?",
-        "answer": "Nessebar is only about 4 km from Sunny Beach. You can take a local bus (lines 1, 2, 5 or 8) or a taxi to reach the amusement park in about 10–15 minutes."
+        "question": "How do I get to the park by bus from Nessebar?",
+        "answer": "Buses to Sunny Beach serve different stops in Nessebar Old Town and New Town. Check the timetable for your starting point and the last return departure if you are going in the evening."
       },
       {
         "question": "Are there public toilets near the park?",
@@ -254,7 +258,7 @@
       },
       {
         "question": "How do I get to Sunny Beach Amusement Park?",
-        "answer": "The park sits on Flower Street (ул. „Цветна“), the central pedestrian promenade of Sunny Beach. From Burgas city centre it is about 35 km (bus or car via the E87). From Burgas Airport (BOJ) it is about 26 km — take a taxi, pre-booked transfer, or summer bus No. 10. The Central Bus Station of Sunny Beach is only about 800 m away, a 10-minute walk."
+        "answer": "The park is on Flower Street by the seafront. Walk there from Sunny Beach bus station. From Burgas, start at South Bus Station. From Burgas Airport, check bus 15 to Burgas and change there for Sunny Beach."
       },
       {
         "question": "What rides and attractions are there?",
@@ -269,7 +273,7 @@
   "basicInfo": {
     "title": "Basic Information",
     "officialName": "Official Name",
-    "officialNameValue": "Sunny Beach Amusement Park (Лунапарк Слънчев бряг)",
+    "officialNameValue": "Лунапарк Слънчев бряг (Sunny Beach Luna Park)",
     "type": "Attraction Type",
     "typeValue": "Amusement Park",
     "country": "Country",
@@ -288,15 +292,16 @@
     "plusCodeValue": "MPV7+59"
   },
   "hours": {
-    "title": "Visiting Hours",
+    "title": "Opening Hours and Season",
     "park": "Park Hours",
-    "parkTime": "Typically 18:00-00:00 (peak season)",
-    "bestTime": "Best Time to Visit",
-    "bestTimeSpring": "Spring: Mild weather, fewer crowds",
-    "bestTimeSummer": "Summer: Peak season, evening visits recommended",
-    "bestTimeAutumn": "Autumn: Pleasant temperatures",
-    "bestTimeWinter": "Winter: Limited operations",
-    "tip": "Evening visits offer the best experience with lights and cooler temperatures."
+    "parkTime": "Check the opening time for your date with the park.",
+    "bestTime": "Planning by Season",
+    "bestTimeSpring": "Spring: Ask whether the park has opened for the season.",
+    "bestTimeSummer": "Summer: Confirm the day’s hours and which rides are running.",
+    "bestTimeAutumn": "Autumn: Check whether the season is still running.",
+    "bestTimeWinter": "Winter: Confirm opening before making a special trip.",
+    "tip": "Call +359 897 847 003 before you go, especially in poor weather. Ask about the rides you want to use as well as opening hours.",
+    "sourceLabel": "Park contact details on Visit Nessebar"
   },
   "tickets": {
     "title": "Admission Information",
@@ -310,19 +315,21 @@
   "transport": {
     "title": "How to Get Here",
     "fromCenter": "From Burgas City Center",
-    "fromCenterDesc": "Sunny Beach is about 35 km north of Burgas. By car, follow Route 9 / E87 north for roughly 35–40 minutes. By bus, Burgas Bus Station South (Автогара Юг) runs frequent services to Sunny Beach; from the Sunny Beach stop it is a short walk to the park.",
+    "fromCenterDesc": "From Burgas, take a Sunny Beach service from South Bus Station (Автогара Юг), sector 3. Check which Nessebar stops your departure serves, and look up the return trip before an evening visit.",
     "fromStation": "From the Bus Station",
-    "fromStationDesc": "Sunny Beach Central Bus Station is only about 800 m from the amusement park. After alighting, walk toward the beach along Flower Street (ул. „Цветна“) for about 10 minutes; the pedestrian zone leads straight to the rides.",
+    "fromStationDesc": "From Sunny Beach bus station (Автогара Слънчев бряг), walk toward the seafront and look for the Luna Park on Flower Street.",
     "fromAirport": "From Burgas Airport (BOJ)",
-    "fromAirportDesc": "Burgas Airport is about 26 km away. The easiest option is a taxi or a pre-booked transfer (approx. 30 minutes). In summer, public Bus No. 10 also connects the airport with Sunny Beach; check the current timetable at the terminal.",
+    "fromAirportDesc": "Burgas Airport lists bus 15 to Burgas. Check which departures serve the terminal, then change at South Bus Station for Sunny Beach. A taxi or pre-booked transfer is another option.",
     "taxi": "Taxi & Rideshare",
     "taxiDesc": "Taxis are widely available at Burgas Airport, Burgas train station and across Sunny Beach. Use a licensed cab (clearly marked, with a meter) and agree the fare or check the meter before boarding. A ride from the airport to the resort centre typically takes 25–35 minutes depending on season and traffic.",
     "publicTransport": "Local Public Transport",
-    "publicTransportDesc": "Within Sunny Beach, or coming from nearby Nessebar, take local buses 1, 2, 5 or 8 and alight at the 'Center' (Център) or 'Flower Street' (Цветна) stops. Services are most frequent from May to September.",
+    "publicTransportDesc": "From Nessebar, check the timetable for a bus to Sunny Beach and confirm whether it serves the Old Town or New Town stop you’re using.",
     "walking": "Walking",
-    "walkingDesc": "The park sits in the heart of Sunny Beach on Flower Street, the resort's main pedestrian promenade. If you are staying in Sunny Beach, it is an easy, flat walk from almost any hotel.",
+    "walkingDesc": "If you’re staying in central Sunny Beach, walk toward the seafront and use Flower Street and the name Лунапарк Слънчев бряг to find the park.",
     "driving": "Driving & Parking",
-    "drivingDesc": "Set your navigation to 'Sunny Beach Amusement Park'. Because the park is inside a pedestrian zone, we suggest parking at one of the paid lots nearby (for example by the Central Bus Station) and walking the last few minutes to the entrance."
+    "drivingDesc": "Set your navigation to 'Sunny Beach Amusement Park'. Because the park is inside a pedestrian zone, we suggest parking at one of the paid lots nearby (for example by the Central Bus Station) and walking the last few minutes to the entrance.",
+    "busSourceLabel": "Burgas bus station timetable",
+    "airportSourceLabel": "Burgas Airport public transport"
   },
   "gallery": {
     "previous": "Previous photo",
@@ -490,15 +497,15 @@
         "name": "Spring (Apr–Jun)",
         "weather": "Mild days of 16–24°C with breezy, changeable skies and occasional showers.",
         "sea": "The sea warms slowly and is still cool for swimming early on; the shore is quiet.",
-        "park": "The park opens for the season; evenings are fresh and the promenade is calm.",
+        "park": "Check whether the park has opened for the season.",
         "tip": "A light jacket for the evening and comfortable shoes for walking."
       },
       {
         "key": "summer",
         "name": "Summer (Jul–Aug)",
-        "weather": "Hot and dry, 28–33°C by day; the park's open hours fall in the cooler evening.",
+        "weather": "Hot and dry, with daytime temperatures of 28–33°C.",
         "sea": "Warm, swimmable Black Sea (23–26°C) and busy, lively beaches.",
-        "park": "Peak season — most rides run, with the longest hours and biggest crowds after sunset.",
+        "park": "Confirm that day’s hours before planning an evening visit.",
         "tip": "Sunscreen, hat, water and a power bank; arrive early to beat queues."
       },
       {
@@ -506,7 +513,7 @@
         "name": "Autumn (Sep–Oct)",
         "weather": "Warm, settled early autumn (22–27°C) cooling toward October, with fewer crowds.",
         "sea": "The sea stays pleasantly warm into September — great for beach days.",
-        "park": "Still operating in early autumn with comfortable temperatures and shorter lines.",
+        "park": "Ask whether the season is still running before going.",
         "tip": "Light layers and a small umbrella for the occasional shower."
       },
       {
@@ -514,7 +521,7 @@
         "name": "Winter (Nov–Mar)",
         "weather": "Cool and wet, 5–11°C; the resort is largely closed and quiet.",
         "sea": "Cold, grey sea, with stormier swells possible along the coast.",
-        "park": "Generally closed outside the summer season; confirm before travelling.",
+        "park": "Confirm directly with the park before making a winter trip.",
         "tip": "Only plan a visit if you have confirmed seasonal opening hours."
       }
     ],
@@ -523,7 +530,7 @@
   },
   "itineraries": {
     "title": "Suggested Itineraries",
-    "overview": "Flexible plans built around different travel styles. Timings assume the park's evening operating hours in peak season.",
+    "overview": "Use these plans once you have confirmed the opening time for your date.",
     "audienceTitle": "By Type of Visitor",
     "audiences": [
       {

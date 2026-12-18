@@ -23,7 +23,12 @@ export default function middleware(request: NextRequest) {
     return response;
   }
 
-  return handleI18nRouting(request);
+  const response = handleI18nRouting(request);
+  if (routing.locales.some((locale) => request.nextUrl.pathname === `/${locale}`)) {
+    // The homepage metadata and sitemap publish the canonical language URLs.
+    response.headers.delete('Link');
+  }
+  return response;
 }
 
 export const config = {

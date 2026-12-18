@@ -20,9 +20,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const locale of routing.locales) {
     const isDefault = locale === routing.defaultLocale;
     for (const page of pages) {
+      let lastModified = '2026-08-31';
+      if (page === '') {
+        lastModified = '2026-12-17';
+      } else if (page === '/sources' || page.startsWith('/nearby')) {
+        lastModified = '2026-11-23';
+      }
       entries.push({
         url: `${baseUrl}/${locale}${page}`,
-        lastModified: new Date((page === '' || page === '/sources' || page.startsWith('/nearby')) ? '2026-11-23' : '2026-08-31'),
+        lastModified: new Date(lastModified),
         changeFrequency: page === '' ? 'weekly' : 'monthly',
         priority: page === '' ? (isDefault ? 1 : 0.8) : 0.5,
         alternates: {

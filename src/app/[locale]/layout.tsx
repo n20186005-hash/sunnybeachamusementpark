@@ -13,7 +13,7 @@ export function generateStaticParams() {
 const BASE_URL = 'https://sunnybeachamusementpark.com';
 const GA_ID = 'G-HXM22WWPKP';
 const DATE_PUBLISHED = '2026-08-31';
-const LAST_UPDATED = '2026-11-23';
+const LAST_UPDATED = '2026-12-17';
 
 const touristAttractionJsonLd = {
   '@context': 'https://schema.org',
@@ -33,22 +33,6 @@ const touristAttractionJsonLd = {
   url: BASE_URL,
   image: [`${BASE_URL}/gallery/sunny-beach-amusement-park-1.jpg`],
   isAccessibleForFree: true,
-  openingHoursSpecification: {
-    '@type': 'OpeningHoursSpecification',
-    dayOfWeek: [
-      'Monday',
-      'Tuesday',
-      'Wednesday',
-      'Thursday',
-      'Friday',
-      'Saturday',
-      'Sunday',
-    ],
-    opens: '18:00',
-    closes: '00:00',
-    validFrom: '2026-06-01',
-    validTo: '2026-09-30',
-  },
   telephone: '+359897847003',
   address: {
     '@type': 'PostalAddress',
