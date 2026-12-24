@@ -62,7 +62,7 @@ const organizationJsonLd = {
   url: BASE_URL,
   logo: `${BASE_URL}/icons/icon.svg`,
   description:
-    'Independent, non-profit tourism information project about Sunny Beach Amusement Park in Sunny Beach, Burgas Province, Bulgaria.',
+    'Independent tourism information project about Sunny Beach Amusement Park in Sunny Beach, Burgas Province, Bulgaria.',
   areaServed: 'BG',
 };
 
@@ -187,6 +187,9 @@ export default async function LocaleLayout({
   return (
     <html lang={langAttr} dir={locale === 'he' ? 'rtl' : 'ltr'} suppressHydrationWarning>
       <head>
+    <meta name="google-adsense-account" content="ca-pub-9279583389810634" />
+    <template data-adsense-disabled="" dangerouslySetInnerHTML={{ __html: "<script async src=\"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9279583389810634\" crossorigin=\"anonymous\"></script>" }} />
+
         {/* Google Analytics 4 */}
         <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} />
         <script

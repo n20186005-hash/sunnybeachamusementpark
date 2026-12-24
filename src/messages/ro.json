@@ -125,7 +125,7 @@
   },
   "facilities": {
     "title": "Facilități pentru vizitatori în jurul parcului",
-    "subtitle": "O prezentare neutră a serviciilor din apropierea Sunny Beach Amusement Park. Ca site independent, non-profit de informare, descriem doar tipurile de facilități și nu recomandăm afaceri specifice.",
+    "subtitle": "O prezentare neutră a serviciilor din apropierea Sunny Beach Amusement Park. Ca site independent de informare, descriem doar tipurile de facilități și nu recomandăm afaceri specifice.",
     "items": [
       {
         "type": "toilets",
@@ -594,7 +594,7 @@
   },
   "responsibility": {
     "title": "Știință și responsabilitatea vizitatorului",
-    "overview": "Câteva note despre mediul local și cum să vă bucurați de parc și de coastă în mod responsabil, ca ghid independent non-profit.",
+    "overview": "Câteva note despre mediul local și cum să vă bucurați de parc și de coastă în mod responsabil, ca ghid independent.",
     "items": [
       {
         "icon": "water",

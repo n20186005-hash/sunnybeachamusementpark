@@ -125,7 +125,7 @@
   },
   "facilities": {
     "title": "Visitor Facilities Around the Park",
-    "subtitle": "A neutral overview of services near Sunny Beach Amusement Park. As an independent, non-profit informational site, we describe facility types only and do not recommend specific businesses.",
+    "subtitle": "A neutral overview of services near Sunny Beach Amusement Park. As an independent informational site, we describe facility types only and do not recommend specific businesses.",
     "items": [
       {
         "type": "toilets",
@@ -594,7 +594,7 @@
   },
   "responsibility": {
     "title": "Science & Visitor Responsibility",
-    "overview": "A few notes on the local environment and how to enjoy the park and coast responsibly, as an independent non-profit guide.",
+    "overview": "A few notes on the local environment and how to enjoy the park and coast responsibly, as an independent guide.",
     "items": [
       {
         "icon": "water",
